@@ -166,6 +166,13 @@
     min-height: 66px;
   }
 
+  @media (max-width: 480px) {
+    .site-nav {
+      gap: 0.65rem;
+      min-height: 64px;
+    }
+  }
+
   .brand {
     display: inline-flex;
     align-items: center;
@@ -228,6 +235,8 @@
     font-weight: 600;
     font-size: 0.9rem;
     cursor: pointer;
+    flex-shrink: 0;
+    white-space: nowrap;
     anchor-name: --nav-toggle;
   }
 
@@ -238,7 +247,9 @@
     border-radius: var(--radius-md);
     background: var(--bg-elevated);
     box-shadow: var(--shadow-md);
-    min-width: 220px;
+    width: min(260px, calc(100vw - 2rem));
+    max-height: calc(100dvh - 88px);
+    overflow-y: auto;
 
     /* Fixed fallback declared before anchor() */
     position: fixed;
@@ -255,15 +266,20 @@
     }
   }
 
+  .site-nav:not(.is-wide):not(.is-measuring) .nav-menu:not(:popover-open):not(.\:popover-open) {
+    display: none;
+  }
+
   .nav-menu:is(:popover-open, .\:popover-open) {
     display: grid;
     gap: 0.25rem;
   }
 
   .nav-menu a {
-    display: inline-flex;
+    display: flex;
     align-items: center;
-    padding: 0.5rem 0.8rem;
+    width: 100%;
+    padding: 0.55rem 0.8rem;
     border-radius: 8px;
     text-decoration: none;
     color: var(--text-muted);
@@ -299,7 +315,18 @@
     border: 0;
     background: transparent;
     box-shadow: none;
-    min-width: 0;
+    flex-shrink: 0;
+    width: max-content;
+    min-width: max-content;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .site-nav.is-wide .nav-menu a,
+  .site-nav.is-measuring .nav-menu a {
+    display: inline-flex;
+    width: auto;
+    padding: 0.5rem 0.8rem;
   }
 
   .site-nav.is-measuring .nav-menu {

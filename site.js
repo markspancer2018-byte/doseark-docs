@@ -100,6 +100,7 @@
     if (!nav || !menu || !toggle) return;
 
     const supportsPopover = typeof menu.showPopover === "function";
+    let lastMeasuredWidth = -1;
 
     function closeMenu() {
       if (supportsPopover) {
@@ -111,15 +112,30 @@
       }
     }
 
-    function measureFit() {
-      closeMenu();
+    function measureFit(force = false) {
+      const currentWidth = nav.clientWidth;
+      if (!force && currentWidth === lastMeasuredWidth) {
+        return;
+      }
+      lastMeasuredWidth = currentWidth;
+
+      if (force) {
+        closeMenu();
+      }
       nav.classList.remove("is-wide");
       nav.classList.add("is-measuring");
 
-      const fits = nav.scrollWidth <= nav.clientWidth + 1;
+      const fits =
+        nav.scrollWidth <= nav.clientWidth + 1 &&
+        menu.scrollWidth <= menu.clientWidth + 1;
+
       nav.classList.remove("is-measuring");
       nav.classList.toggle("is-wide", fits);
       toggle.setAttribute("aria-hidden", String(fits));
+
+      if (fits) {
+        closeMenu();
+      }
     }
 
     if (!supportsPopover) {
@@ -140,14 +156,17 @@
     }
 
     if (typeof ResizeObserver === "function") {
-      const ro = new ResizeObserver(() => measureFit());
+      const ro = new ResizeObserver(() => measureFit(false));
       ro.observe(nav);
     } else {
-      window.addEventListener("resize", measureFit);
+      window.addEventListener("resize", () => measureFit(false));
     }
 
-    window.addEventListener("dosearc:langchange", measureFit);
-    measureFit();
+    window.addEventListener("dosearc:langchange", () => measureFit(true));
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(() => measureFit(true));
+    }
+    measureFit(true);
   }
 
   document.addEventListener("DOMContentLoaded", () => {
