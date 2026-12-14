@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title data-i18n="privacy.meta.title">Privacy Policy — DoseTide</title>
-  <meta name="description" data-i18n-content="privacy.meta.desc" content="DoseTide Privacy Policy: 100% on-device storage, strict Apple HealthKit non-sharing commitment, and zero third-party analytics.">
+  <title data-i18n="privacy.meta.title">Privacy Policy — DoseArc</title>
+  <meta name="description" data-i18n-content="privacy.meta.desc" content="DoseArc Privacy Policy: 100% on-device storage, strict Apple HealthKit non-sharing commitment, and zero third-party analytics.">
   <link rel="icon" type="image/png" href="./assets/app-icon.png">
   <link rel="apple-touch-icon" href="./assets/app-icon.png">
   <link rel="stylesheet" href="./styles.css">
@@ -16,8 +16,8 @@
   <header class="site-header">
     <nav class="site-nav container" aria-label="Main navigation">
       <a class="brand" href="./index.html">
-        <img src="./assets/app-icon.png" alt="DoseTide icon" width="34" height="34">
-        <span>DoseTide</span>
+        <img src="./assets/app-icon.png" alt="DoseArc icon" width="34" height="34">
+        <span>DoseArc</span>
       </a>
 
       <div class="nav-spacer"></div>
@@ -44,50 +44,50 @@
   <main class="container">
     <div class="page-header">
       <h1 data-i18n="privacy.title">Privacy Policy</h1>
-      <p data-i18n="privacy.updated">Effective Date: December 14, 2026 • DoseTide: GLP-1 Shot Tracker</p>
+      <p data-i18n="privacy.updated">Effective Date: December 14, 2026 • DoseArc: GLP-1 Shot Tracker</p>
     </div>
 
     <div class="prose">
       <section class="prose-block">
         <h2 data-i18n="privacy.s1.title">1. On-Device Data Storage (Zero Developer Servers)</h2>
-        <p data-i18n="privacy.s1.body">DoseTide stores all your personal entries — including injection logs, selected medications, injection site rotation history, body weight records, side-effect ratings, protein and water totals, vial/pen inventory, and generated PDF or JSON/CSV files — locally on your iPhone using Apple SwiftData and shared App Group storage (solely so your Home Screen and Lock Screen widgets can display your local summary).</p>
+        <p data-i18n="privacy.s1.body">DoseArc stores all your personal entries — including injection logs, selected medications, injection site rotation history, body weight records, side-effect ratings, protein and water totals, vial/pen inventory, and generated PDF or JSON/CSV files — locally on your iPhone using Apple SwiftData and shared App Group storage (solely so your Home Screen and Lock Screen widgets can display your local summary).</p>
         <p data-i18n="privacy.s1.body2">We do not require user accounts, and we do not operate backend servers that collect, read, or store your health journal.</p>
       </section>
 
       <section class="prose-block">
         <h2 data-i18n="privacy.s2.title">2. Apple Health (HealthKit) Data</h2>
-        <p data-i18n="privacy.s2.intro">Apple Health integration in DoseTide Pro is strictly optional and disabled by default. When you explicitly grant permission in iOS:</p>
+        <p data-i18n="privacy.s2.intro">Apple Health integration in DoseArc Pro is strictly optional and disabled by default. When you explicitly grant permission in iOS:</p>
         <ul>
-          <li data-i18n="privacy.s2.li1">DoseTide reads and writes body mass (weight) entries solely to synchronize your local weight log with Apple Health at your request.</li>
-          <li data-i18n="privacy.s2.li2">Data obtained from HealthKit is never sent off your device by DoseTide, never sold, never shared with third parties, and never used for advertising, marketing, or data brokering.</li>
-          <li data-i18n="privacy.s2.li3">You can disable or revoke HealthKit permissions at any time inside DoseTide Settings or iOS Settings &gt; Health &gt; Data Access &amp; Devices.</li>
+          <li data-i18n="privacy.s2.li1">DoseArc reads and writes body mass (weight) entries solely to synchronize your local weight log with Apple Health at your request.</li>
+          <li data-i18n="privacy.s2.li2">Data obtained from HealthKit is never sent off your device by DoseArc, never sold, never shared with third parties, and never used for advertising, marketing, or data brokering.</li>
+          <li data-i18n="privacy.s2.li3">You can disable or revoke HealthKit permissions at any time inside DoseArc Settings or iOS Settings &gt; Health &gt; Data Access &amp; Devices.</li>
         </ul>
       </section>
 
       <section class="prose-block">
         <h2 data-i18n="privacy.s3.title">3. Analytics, Tracking &amp; Advertising</h2>
-        <p data-i18n="privacy.s3.body">DoseTide contains zero third-party analytics SDKs, zero advertising networks, and zero cross-app tracking. We do not collect device identifiers for tracking (IDFA) or track you across other companies' apps or websites.</p>
+        <p data-i18n="privacy.s3.body">DoseArc contains zero third-party analytics SDKs, zero advertising networks, and zero cross-app tracking. We do not collect device identifiers for tracking (IDFA) or track you across other companies' apps or websites.</p>
       </section>
 
       <section class="prose-block">
         <h2 data-i18n="privacy.s4.title">4. In-App Purchases &amp; Subscriptions</h2>
-        <p data-i18n="privacy.s4.body">Optional DoseTide Pro subscriptions and Lifetime purchases are processed directly by Apple through the App Store and StoreKit 2. DoseTide never receives or stores your payment card details or billing address. Apple only provides your device with cryptographic transaction entitlements to unlock Pro features.</p>
+        <p data-i18n="privacy.s4.body">Optional DoseArc Pro subscriptions and Lifetime purchases are processed directly by Apple through the App Store and StoreKit 2. DoseArc never receives or stores your payment card details or billing address. Apple only provides your device with cryptographic transaction entitlements to unlock Pro features.</p>
       </section>
 
       <section class="prose-block">
-        <h2 data-i18n="privacy.s5.title">5. Local Notifications</h2>
-        <p data-i18n="privacy.s5.body">If you enable injection or vial-expiry reminders, notifications are scheduled locally on your device using Apple UserNotifications. No push tokens or schedule details are sent to external servers.</p>
+        <h2 data-i18n="privacy.s5.title">5. Local Notifications &amp; Apple Calendar (EventKit)</h2>
+        <p data-i18n="privacy.s5.body">If you enable injection or vial-expiry reminders, notifications are scheduled locally on your device using Apple UserNotifications. Apple Calendar sync is strictly optional and disabled by default: when authorized, DoseArc writes only your upcoming or logged shot events into your selected calendar locally and never uploads calendar data.</p>
       </section>
 
       <section class="prose-block">
         <h2 data-i18n="privacy.s6.title">6. Your Control, Export &amp; Deletion</h2>
-        <p data-i18n="privacy.s6.body">You remain in full control of your records at all times. You can delete individual shots, weights, or supply entries inside the app, export your entire log as JSON or CSV, or permanently remove all app data by deleting DoseTide from your device.</p>
+        <p data-i18n="privacy.s6.body">You remain in full control of your records at all times. You can delete individual shots, weights, or supply entries inside the app, export your entire log as JSON or CSV, or permanently remove all app data by deleting DoseArc from your device.</p>
       </section>
 
       <section class="prose-block">
         <h2 data-i18n="privacy.s7.title">7. Contact Us</h2>
         <p>
-          <span data-i18n="privacy.s7.body">If you have any questions regarding this Privacy Policy or your privacy in DoseTide, please email:</span>
+          <span data-i18n="privacy.s7.body">If you have any questions regarding this Privacy Policy or your privacy in DoseArc, please email:</span>
           <a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a>.
         </p>
       </section>
@@ -97,7 +97,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>DoseTide</strong> &mdash; <span data-i18n="footer.tagline">Personal GLP-1 Shot Journal</span> &bull;
+        <strong>DoseArc</strong> &mdash; <span data-i18n="footer.tagline">Personal GLP-1 Shot Journal</span> &bull;
         <a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a>
       </div>
       <div class="footer-links">

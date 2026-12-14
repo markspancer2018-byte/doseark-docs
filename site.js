@@ -1,5 +1,5 @@
 (() => {
-  const STORAGE_KEY = "dosetide_lang";
+  const STORAGE_KEY = "dosearc_lang";
   const SUPPORTED_LANGS = new Set(["en", "uk"]);
 
   // Store default English strings captured from initial DOM
@@ -55,7 +55,7 @@
 
   function applyLang(lang, persist = true) {
     const normalized = SUPPORTED_LANGS.has(lang) ? lang : "en";
-    const dict = (window.DOSETIDE_I18N && window.DOSETIDE_I18N[normalized]) || {};
+    const dict = (window.DOSEARC_I18N && window.DOSEARC_I18N[normalized]) || {};
 
     document.documentElement.lang = normalized;
 
@@ -146,7 +146,7 @@
       window.addEventListener("resize", measureFit);
     }
 
-    window.addEventListener("dosetide:langchange", measureFit);
+    window.addEventListener("dosearc:langchange", measureFit);
     measureFit();
   }
 
@@ -159,7 +159,7 @@
       btn.addEventListener("click", () => {
         const targetLang = btn.getAttribute("data-lang-btn") || "en";
         applyLang(targetLang, true);
-        window.dispatchEvent(new CustomEvent("dosetide:langchange"));
+        window.dispatchEvent(new CustomEvent("dosearc:langchange"));
       });
     });
 

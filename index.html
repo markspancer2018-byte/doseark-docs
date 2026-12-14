@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
-  <title data-i18n="index.meta.title">DoseTide: GLP-1 Shot Tracker — Personal Injection Journal &amp; Level Curve</title>
+  <title data-i18n="index.meta.title">DoseArc: GLP-1 Shot Tracker — Personal Injection Journal &amp; Level Curve</title>
   <meta name="description" data-i18n-content="index.meta.desc" content="Log GLP-1 shots in 2 taps, rotate 6 injection sites automatically, track weight, protein, water, and visualize estimated pharmacokinetic levels on iOS.">
   <link rel="icon" type="image/png" href="./assets/app-icon.png">
   <link rel="apple-touch-icon" href="./assets/app-icon.png">
@@ -16,8 +16,8 @@
   <header class="site-header">
     <nav class="site-nav container" aria-label="Main navigation">
       <a class="brand" href="./index.html">
-        <img src="./assets/app-icon.png" alt="DoseTide icon" width="34" height="34">
-        <span>DoseTide</span>
+        <img src="./assets/app-icon.png" alt="DoseArc icon" width="34" height="34">
+        <span>DoseArc</span>
       </a>
 
       <div class="nav-spacer"></div>
@@ -47,7 +47,7 @@
         <div>
           <div class="eyebrow" data-i18n="index.hero.eyebrow">iOS Personal Wellness Journal • On-Device Privacy</div>
           <h1 data-i18n="index.hero.title">Track every GLP-1 shot in 2 taps — with clarity, not guesswork.</h1>
-          <p class="lead" data-i18n="index.hero.subtitle">DoseTide combines fast injection logging, 6-zone body rotation, daily weight, protein, water and symptom check-ins, and a clear 1-compartment pharmacokinetic level curve stored 100% locally on your iPhone.</p>
+          <p class="lead" data-i18n="index.hero.subtitle">DoseArc combines fast injection logging, 6-zone body rotation, daily weight, protein, water and symptom check-ins, and a clear 1-compartment pharmacokinetic level curve stored 100% locally on your iPhone.</p>
           <div class="btn-row">
             <a class="btn btn-primary" href="#features" data-i18n="index.hero.ctaPrimary">Explore Features</a>
             <a class="btn btn-secondary" href="./support.html" data-i18n="index.hero.ctaSupport">Support &amp; FAQ</a>
@@ -56,9 +56,9 @@
 
         <aside class="hero-panel" aria-label="App Highlights">
           <div class="hero-app-row">
-            <img src="./assets/app-icon.png" alt="DoseTide App Icon" width="64" height="64">
+            <img src="./assets/app-icon.png" alt="DoseArc App Icon" width="64" height="64">
             <div>
-              <strong>DoseTide: GLP-1 Shot Tracker</strong>
+              <strong>DoseArc: GLP-1 Shot Tracker</strong>
               <div class="text-muted" data-i18n="index.panel.platform">iPhone • iOS 17+ • SwiftUI &amp; SwiftData</div>
             </div>
           </div>
@@ -93,8 +93,8 @@
 
         <div class="card-grid">
           <article class="card">
-            <h3 data-i18n="index.feat1.title">Flexible Dosing Schedules</h3>
-            <p data-i18n="index.feat1.desc">Supports standard 7-day schedules, 3.5-day split dosing, 5-day intervals, daily injections, or any custom interval without breaking streaks.</p>
+            <h3 data-i18n="index.feat1.title">Flexible Dosing &amp; Reminders</h3>
+            <p data-i18n="index.feat1.desc">Supports 7-day, 3.5-day split, 5-day, daily, or custom intervals, plus fixed time-of-day alerts, advance notices, missed-shot follow-ups, and Apple Calendar sync.</p>
           </article>
 
           <article class="card">
@@ -146,26 +146,26 @@
               <tr>
                 <td><strong>Semaglutide</strong></td>
                 <td>Ozempic / Wegovy / Compounded</td>
-                <td>168 h (~7 d)</td>
-                <td>36 h</td>
+                <td data-i18n="index.meds.val168h">168 h (~7 d)</td>
+                <td data-i18n="index.meds.val36h">36 h</td>
               </tr>
               <tr>
                 <td><strong>Tirzepatide</strong></td>
                 <td>Mounjaro / Zepbound / Compounded</td>
-                <td>120 h (5 d)</td>
-                <td>24 h</td>
+                <td data-i18n="index.meds.val120h">120 h (5 d)</td>
+                <td data-i18n="index.meds.val24h">24 h</td>
               </tr>
               <tr>
                 <td><strong>Dulaglutide</strong></td>
                 <td>Trulicity</td>
-                <td>120 h (5 d)</td>
-                <td>48 h</td>
+                <td data-i18n="index.meds.val120h">120 h (5 d)</td>
+                <td data-i18n="index.meds.val48h">48 h</td>
               </tr>
               <tr>
                 <td><strong>Liraglutide</strong></td>
                 <td>Saxenda / Victoza</td>
-                <td>13 h</td>
-                <td>10 h</td>
+                <td data-i18n="index.meds.val13h">13 h</td>
+                <td data-i18n="index.meds.val10h">10 h</td>
               </tr>
               <tr>
                 <td>
@@ -173,8 +173,8 @@
                   <span class="badge badge-amber" data-i18n="index.meds.investigationalBadge">Investigational</span>
                 </td>
                 <td data-i18n="index.meds.retatrutideNote">Clinical Trial (LY3437943 — not FDA-approved)</td>
-                <td>144 h (6 d)</td>
-                <td>24 h</td>
+                <td data-i18n="index.meds.val144h">144 h (6 d)</td>
+                <td data-i18n="index.meds.val24h">24 h</td>
               </tr>
               <tr>
                 <td><strong data-i18n="index.meds.customName">Custom</strong></td>
@@ -198,7 +198,7 @@
         <div class="pricing-grid">
           <article class="card">
             <span class="badge" data-i18n="index.free.badge">Free Forever</span>
-            <h3 class="mt-sm" data-i18n="index.free.title">DoseTide Free</h3>
+            <h3 class="mt-sm" data-i18n="index.free.title">DoseArc Free</h3>
             <ul>
               <li data-i18n="index.free.li1">Unlimited 2-tap shot logging &amp; custom intervals</li>
               <li data-i18n="index.free.li2">6-zone body rotation map &amp; history</li>
@@ -209,7 +209,7 @@
 
           <article class="card card-pro">
             <span class="badge" data-i18n="index.pro.badge">7-Day Free Trial on Yearly</span>
-            <h3 class="mt-sm">DoseTide Pro</h3>
+            <h3 class="mt-sm">DoseArc Pro</h3>
             <div class="price-chips">
               <span class="price-chip" data-i18n="index.pro.monthly">$4.99 / month</span>
               <span class="price-chip" data-i18n="index.pro.yearly">$29.99 / year</span>
@@ -230,7 +230,7 @@
       <div class="container">
         <div class="callout callout-amber">
           <h3 data-i18n="index.disclaimer.title">Medical Disclaimer &amp; Mathematical Approximation Notice</h3>
-          <p data-i18n="index.disclaimer.body">DoseTide is a personal wellness journal designed strictly for informational record-keeping. It is not a medical device, does not calculate therapeutic doses, and does not provide medical advice, diagnosis, or treatment. Estimated medication curves use a 1-compartment first-order Bateman pharmacokinetic model based on published population averages and may differ significantly from individual blood levels. Always follow your licensed healthcare provider's prescription and guidance.</p>
+          <p data-i18n="index.disclaimer.body">DoseArc is a personal wellness journal designed strictly for informational record-keeping. It is not a medical device, does not calculate therapeutic doses, and does not provide medical advice, diagnosis, or treatment. Estimated medication curves use a 1-compartment first-order Bateman pharmacokinetic model based on published population averages and may differ significantly from individual blood levels. Always follow your licensed healthcare provider's prescription and guidance.</p>
         </div>
       </div>
     </section>
@@ -239,7 +239,7 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <strong>DoseTide</strong> &mdash; <span data-i18n="footer.tagline">Personal GLP-1 Shot Journal</span> &bull;
+        <strong>DoseArc</strong> &mdash; <span data-i18n="footer.tagline">Personal GLP-1 Shot Journal</span> &bull;
         <a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a>
       </div>
       <div class="footer-links">
