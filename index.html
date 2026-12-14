@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title data-i18n="index.meta.title">DoseTide: GLP-1 Shot Tracker — Personal Injection Journal &amp; Level Curve</title>
+  <meta name="description" data-i18n-content="index.meta.desc" content="Log GLP-1 shots in 2 taps, rotate 6 injection sites automatically, track weight, protein, water, and visualize estimated pharmacokinetic levels on iOS.">
+  <link rel="icon" type="image/png" href="./assets/app-icon.png">
+  <link rel="apple-touch-icon" href="./assets/app-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./i18n.js" defer></script>
+  <script src="./site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="site-nav container" aria-label="Main navigation">
+      <a class="brand" href="./index.html">
+        <img src="./assets/app-icon.png" alt="DoseTide icon" width="34" height="34">
+        <span>DoseTide</span>
+      </a>
+
+      <div class="nav-spacer"></div>
+
+      <div id="site-menu" class="nav-menu" popover="auto">
+        <a href="./index.html" aria-current="page" data-i18n="nav.overview">Overview</a>
+        <a href="./support.html" data-i18n="nav.support">Support &amp; FAQ</a>
+        <a href="./privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
+        <a href="./terms.html" data-i18n="nav.terms">Terms of Use</a>
+      </div>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang-btn="uk" aria-pressed="false">UK</button>
+      </div>
+
+      <button type="button" class="nav-toggle" popovertarget="site-menu" aria-label="Menu">
+        <span aria-hidden="true">&#9776;</span>
+        <span data-i18n="nav.menu">Menu</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow" data-i18n="index.hero.eyebrow">iOS Personal Wellness Journal • On-Device Privacy</div>
+          <h1 data-i18n="index.hero.title">Track every GLP-1 shot in 2 taps — with clarity, not guesswork.</h1>
+          <p class="lead" data-i18n="index.hero.subtitle">DoseTide combines fast injection logging, 6-zone body rotation, daily weight, protein, water and symptom check-ins, and a clear 1-compartment pharmacokinetic level curve stored 100% locally on your iPhone.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="#features" data-i18n="index.hero.ctaPrimary">Explore Features</a>
+            <a class="btn btn-secondary" href="./support.html" data-i18n="index.hero.ctaSupport">Support &amp; FAQ</a>
+          </div>
+        </div>
+
+        <aside class="hero-panel" aria-label="App Highlights">
+          <div class="hero-app-row">
+            <img src="./assets/app-icon.png" alt="DoseTide App Icon" width="64" height="64">
+            <div>
+              <strong>DoseTide: GLP-1 Shot Tracker</strong>
+              <div class="text-muted" data-i18n="index.panel.platform">iPhone • iOS 17+ • SwiftUI &amp; SwiftData</div>
+            </div>
+          </div>
+          <div class="metric-pills">
+            <div class="metric-pill">
+              <strong data-i18n="index.panel.pill1Title">2-Tap Logging</strong>
+              <span data-i18n="index.panel.pill1Sub">Weekly, split-dose, 5-day, daily</span>
+            </div>
+            <div class="metric-pill">
+              <strong data-i18n="index.panel.pill2Title">6-Zone Body Map</strong>
+              <span data-i18n="index.panel.pill2Sub">Star marks next recommended site</span>
+            </div>
+            <div class="metric-pill">
+              <strong data-i18n="index.panel.pill3Title">7-Day Curve Free</strong>
+              <span data-i18n="index.panel.pill3Sub">Bateman 1-compartment model</span>
+            </div>
+            <div class="metric-pill">
+              <strong data-i18n="index.panel.pill4Title">Zero Tracking</strong>
+              <span data-i18n="index.panel.pill4Sub">No account or cloud lock-in</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2 data-i18n="index.features.heading">Designed around real daily GLP-1 routines</h2>
+          <p data-i18n="index.features.sub">Generous free core tools, plus Pro utilities for long-term insights and clinician visits.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card">
+            <h3 data-i18n="index.feat1.title">Flexible Dosing Schedules</h3>
+            <p data-i18n="index.feat1.desc">Supports standard 7-day schedules, 3.5-day split dosing, 5-day intervals, daily injections, or any custom interval without breaking streaks.</p>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="index.feat2.title">Interactive 6-Zone Rotation</h3>
+            <p data-i18n="index.feat2.desc">Tap Abdomen L/R, Thigh L/R, or Arm L/R right on the body silhouette. A star automatically highlights the next suggested zone based on your log history.</p>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="index.feat3.title">Daily Habits &amp; Side Effects</h3>
+            <p data-i18n="index.feat3.desc">Log weight toward your goal, track protein (+20g/+30g) and hydration (+250ml/+500ml) in one tap, and rate 5 common side-effect categories (1–5).</p>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="index.feat4.title">Vial &amp; Pen Inventory (Pro)</h3>
+            <p data-i18n="index.feat4.desc">Track remaining mg and doses across pens or vials, auto-deduct on each logged shot, and monitor the 28-day open-vial countdown.</p>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="index.feat5.title">Clinician PDF &amp; Backups (Pro)</h3>
+            <p data-i18n="index.feat5.desc">Export clean multi-page PDF summaries for doctor appointments, plus full JSON/CSV backup and restore whenever you switch devices.</p>
+          </article>
+
+          <article class="card">
+            <h3 data-i18n="index.feat6.title">Apple Health &amp; Widgets (Pro)</h3>
+            <p data-i18n="index.feat6.desc">Optional two-way Apple Health weight sync plus Home Screen and Lock Screen widgets that update immediately after every logged shot.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2 data-i18n="index.meds.heading">Supported GLP-1 &amp; Multi-Agonist Profiles</h2>
+          <p data-i18n="index.meds.sub">Default half-life and time-to-peak parameters used for mathematical Bateman curve visualization (sourced from FDA labels &amp; published clinical trials).</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th data-i18n="index.meds.colMed">Medication</th>
+                <th data-i18n="index.meds.colBrands">Examples / Status</th>
+                <th data-i18n="index.meds.colHalf">Half-life (t₁/₂)</th>
+                <th data-i18n="index.meds.colTmax">Peak (Tmax)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Semaglutide</strong></td>
+                <td>Ozempic / Wegovy / Compounded</td>
+                <td>168 h (~7 d)</td>
+                <td>36 h</td>
+              </tr>
+              <tr>
+                <td><strong>Tirzepatide</strong></td>
+                <td>Mounjaro / Zepbound / Compounded</td>
+                <td>120 h (5 d)</td>
+                <td>24 h</td>
+              </tr>
+              <tr>
+                <td><strong>Dulaglutide</strong></td>
+                <td>Trulicity</td>
+                <td>120 h (5 d)</td>
+                <td>48 h</td>
+              </tr>
+              <tr>
+                <td><strong>Liraglutide</strong></td>
+                <td>Saxenda / Victoza</td>
+                <td>13 h</td>
+                <td>10 h</td>
+              </tr>
+              <tr>
+                <td>
+                  <strong>Retatrutide</strong>
+                  <span class="badge badge-amber" data-i18n="index.meds.investigationalBadge">Investigational</span>
+                </td>
+                <td data-i18n="index.meds.retatrutideNote">Clinical Trial (LY3437943 — not FDA-approved)</td>
+                <td>144 h (6 d)</td>
+                <td>24 h</td>
+              </tr>
+              <tr>
+                <td><strong data-i18n="index.meds.customName">Custom</strong></td>
+                <td data-i18n="index.meds.customNote">User-defined protocol &amp; PK constants</td>
+                <td data-i18n="index.meds.customVal">Custom (h)</td>
+                <td data-i18n="index.meds.customVal">Custom (h)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2 data-i18n="index.pricing.heading">Simple, transparent pricing</h2>
+          <p data-i18n="index.pricing.sub">Essential logging, site rotation, and 7-day charts are free forever.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="card">
+            <span class="badge" data-i18n="index.free.badge">Free Forever</span>
+            <h3 class="mt-sm" data-i18n="index.free.title">DoseTide Free</h3>
+            <ul>
+              <li data-i18n="index.free.li1">Unlimited 2-tap shot logging &amp; custom intervals</li>
+              <li data-i18n="index.free.li2">6-zone body rotation map &amp; history</li>
+              <li data-i18n="index.free.li3">7-day pharmacokinetic level curve</li>
+              <li data-i18n="index.free.li4">Daily weight, side effects, protein &amp; water log</li>
+            </ul>
+          </article>
+
+          <article class="card card-pro">
+            <span class="badge" data-i18n="index.pro.badge">7-Day Free Trial on Yearly</span>
+            <h3 class="mt-sm">DoseTide Pro</h3>
+            <div class="price-chips">
+              <span class="price-chip" data-i18n="index.pro.monthly">$4.99 / month</span>
+              <span class="price-chip" data-i18n="index.pro.yearly">$29.99 / year</span>
+              <span class="price-chip" data-i18n="index.pro.lifetime">$49.99 Lifetime</span>
+            </div>
+            <ul>
+              <li data-i18n="index.pro.li1">30-day, 90-day &amp; All-time curves with weight/symptom overlay</li>
+              <li data-i18n="index.pro.li2">Vial &amp; Pen Inventory with auto-deduct &amp; 28-day open timer</li>
+              <li data-i18n="index.pro.li3">Doctor-ready PDF summary export &amp; JSON/CSV backup/restore</li>
+              <li data-i18n="index.pro.li4">Two-way Apple Health weight sync + Home &amp; Lock Screen widgets</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="callout callout-amber">
+          <h3 data-i18n="index.disclaimer.title">Medical Disclaimer &amp; Mathematical Approximation Notice</h3>
+          <p data-i18n="index.disclaimer.body">DoseTide is a personal wellness journal designed strictly for informational record-keeping. It is not a medical device, does not calculate therapeutic doses, and does not provide medical advice, diagnosis, or treatment. Estimated medication curves use a 1-compartment first-order Bateman pharmacokinetic model based on published population averages and may differ significantly from individual blood levels. Always follow your licensed healthcare provider's prescription and guidance.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>DoseTide</strong> &mdash; <span data-i18n="footer.tagline">Personal GLP-1 Shot Journal</span> &bull;
+        <a href="mailto:markspancer2018@gmail.com">markspancer2018@gmail.com</a>
+      </div>
+      <div class="footer-links">
+        <a href="./index.html" data-i18n="nav.overview">Overview</a>
+        <a href="./support.html" data-i18n="nav.support">Support &amp; FAQ</a>
+        <a href="./privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
+        <a href="./terms.html" data-i18n="nav.terms">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
